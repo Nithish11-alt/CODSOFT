@@ -1,17 +1,28 @@
-import re
+String botReply(String text) {
+  text = text.toLowerCase();
 
-while True:
-    user = input("You: ")
-
-    if re.search(r"hi|hello|hey", user, re.IGNORECASE):
-        print("Bot: Hello!")
-
-    elif re.search(r"how are you", user, re.IGNORECASE):
-        print("Bot: I am fine.")
-
-    elif re.search(r"bye|exit", user, re.IGNORECASE):
-        print("Bot: Goodbye!")
-        break
-
-    else:
-        print("Bot: I don't understand.")
+  if (text.contains("hi") || text.contains("hello")) {
+    return "Hello! I am your student assistant.";
+  } 
+  else if (text.contains("course") || text.contains("department")) {
+    return "We offer ECE, CSE, IT and Mechanical courses.";
+  } 
+  else if (text.contains("internship")) {
+    return "You can apply internships through LinkedIn, Internshala and company websites.";
+  } 
+  else if (text.contains("timetable")) {
+    return "Your timetable is available in the college portal.";
+  } 
+  else if (text.contains("placement")) {
+    return "Placement training starts from 3rd year.";
+  } 
+  else if (text.contains("project")) {
+    return "Final year projects include IoT, AI, Robotics and Embedded systems.";
+  }
+  else if (text.contains("bye")) {
+    return "Good luck with your studies!";
+  }
+  else {
+    return "Please ask about courses, internship, placement or projects.";
+  }
+}
